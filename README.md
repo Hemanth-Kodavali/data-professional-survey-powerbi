@@ -67,4 +67,5 @@ GitHub: [Hemanth-Kodavali](https://github.com/Hemanth-Kodavali)
 
 ## 📸 Dashboard Preview
 
-![Data Professional Survey Dashboard](dashboard-preview.jpg)
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 183337" src="https://github.com/user-attachments/assets/cf239853-8cf8-43ae-b00d-761c520256ad" />
+
