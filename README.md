@@ -65,4 +65,6 @@ Power BI helped transform survey data into meaningful visual insights that can s
 
 GitHub: [Hemanth-Kodavali](https://github.com/Hemanth-Kodavali)
 
+## 📸 Dashboard Preview
 
+![Data Professional Survey Dashboard](dashboard-preview.jpg)
